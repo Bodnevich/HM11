@@ -2,7 +2,7 @@
 // click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
 public class Main {
     // Метод для задания 1
-    public static void liptYear(int year) {
+    public static void definitionOfLeapYear (int year) {
         if (year % 4 == 0 && year % 100 != 0 || year % 400 == 0) {
             System.out.println(year + " год - високосный год");
         } else {
@@ -44,7 +44,7 @@ public class Main {
     }
     public static void main(String[] args) {
         System.out.println("Задание 1");
-        liptYear(2025);
+        definitionOfLeapYear(2025);
 
         System.out.println("Задание 2");
         softwareDefinition(2015, 0);
